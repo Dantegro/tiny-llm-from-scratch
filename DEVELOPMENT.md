@@ -15,3 +15,4 @@ When you open a new terminal in the project folder, use the wrapper for your com
 ./use-external-tool.sh pip --version
 ./use-external-tool.sh python train.py
 ./use-external-tool.sh pip install -r requirements.txt
+```
